@@ -1,0 +1,1 @@
+Hola, este es mi repositorio para el Proyecto Final del curso. El objetivo de este proyecto es crear un programa para hacer reservaciones en un cine, durante los 7 días de la semana, en cada horario, sala y para cada función. Además, el programa permite cancelar reservaciones y mostrar la disponibilidad de asientos.
